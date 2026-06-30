@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roshan — Java Developer</title>
+<meta name="description" content="Roshan — Backend Engineer & AI/ML Developer. National hackathon winner building enterprise-grade systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=Space+Grotesk:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<canvas id="meshCanvas"></canvas>
+
+<div class="grain"></div>
+
+<nav class="nav">
+  <a href="#top" class="nav-mark">R<span class="dot">.</span></a>
+  <div class="nav-links">
+    <a href="#trophies" data-cursor-hover>Honours and Awards</a>
+    <a href="#skills" data-cursor-hover>Stack</a>
+    <a href="#projects" data-cursor-hover>Projects</a>
+    <a href="#timeline" data-cursor-hover>My Timeline</a>
+    <a href="#contact" data-cursor-hover class="nav-cta">Connect</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="hero-inner">
+    <div class="badge" data-cursor-hover>
+      <span class="badge-pulse"></span>
+      Available for Software Developer Roles and Java Developer Roles
+    </div>
+
+    <h1 class="hero-title">
+      <span class="line">Hello Everyone</span>
+      <span class="line gradient-text">I Am Roshan</span class="cursor-blink">
+     </span></span>
+    </h1>
+
+    <p class="hero-sub">
+     Backend Developer | Core Java | Spring boot | Spring Core | Hibernate
+      <span class="mono">600+</span> DSA problems Solved | <span class="mono">3x</span> hackathon winner | Java Developer
+    
+    </p>
+
+    <div class="hero-actions">
+      <a href="#projects" class="btn btn-primary" data-cursor-hover><span>See What I've Shipped</span></a>
+      <a href="#contact" class="btn btn-ghost" data-cursor-hover><span>Say Hello</span></a>
+    </div>
+  </div>
+
+  <div class="terminal-strip" aria-hidden="true">
+    <span class="terminal-line" id="terminalLine"></span><span class="terminal-caret">&#9608;</span>
+  </div>
+
+  <div class="scroll-indicator" data-cursor-hover>
+    <span>Scroll</span>
+    <div class="scroll-line"><div class="scroll-fill"></div></div>
+  </div>
+</header>
+
+<main>
+
+  <!-- HALL OF FAME -->
+  <section class="section" id="trophies">
+    <div class="section-head">
+      <span class="eyebrow">Track Record</span>
+      <h2>The Awards</h2>
+      <p class="section-desc">Three hackathons, three podiums.</p>
+    </div>
+
+    <div class="trophy-grid">
+      <article class="trophy-card trophy-gold" data-cursor-hover>
+        <div class="trophy-rank">1st</div>
+        <h3>GNIT National Hackathon</h3>
+        <p class="trophy-meta">Beat 50+ teams to the top spot</p>
+        <div class="trophy-prize">
+          <span class="prize-symbol">₹</span><span class="counter" data-target="20000">0</span>
+        </div>
+      </article>
+
+      <article class="trophy-card trophy-violet" data-cursor-hover>
+        <div class="trophy-rank">2nd</div>
+        <h3>GDG &times; GLEC Hackathon</h3>
+        <p class="trophy-meta">2nd out of 522 teams nationwide</p>
+        <div class="trophy-prize">
+          <span class="prize-symbol">₹</span><span class="counter" data-target="15000">0</span>
+        </div>
+      </article>
+
+      <article class="trophy-card trophy-bronze" data-cursor-hover>
+        <div class="trophy-rank">3rd</div>
+        <h3>Virtual Vista 3.0</h3>
+        <p class="trophy-meta">Solo entry, 3rd out of 200+ teams</p>
+        <div class="trophy-prize">
+          <span class="prize-symbol">₹</span><span class="counter" data-target="5000">0</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <div class="section-head">
+      <h2>TECHNICAL SKILLS</h2>
+    </div>
+
+    <div class="bento-skills">
+      <div class="skill-box" data-cursor-hover>
+        <h3>Languages</h3>
+        <div class="chip-row">
+          <span class="chip">Java</span>
+          <span class="chip">Python</span>
+          <span class="chip">C</span>
+          <span class="chip">JavaScript</span>
+          <span class="chip">SQL</span>
+        </div>
+      </div>
+
+      <div class="skill-box" data-cursor-hover>
+        <h3>Core Backend</h3>
+        <div class="chip-row">
+          <span class="chip">Spring Core</span>
+          <span class="chip">Spring Boot</span>
+          <span class="chip">REST APIs</span>
+          <span class="chip">Hibernate</span>
+          <span class="chip">Spring Data JPA</span>
+        </div>
+      </div>
+
+      <div class="skill-box" data-cursor-hover>
+        <h3>Frontend</h3>
+        <div class="chip-row">
+          <span class="chip">HTML5</span>
+          <span class="chip">CSS3</span>
+          <span class="chip">ES6+ JavaScript</span>
+        </div>
+      </div>
+
+      <div class="skill-box" data-cursor-hover>
+        <h3>Developer Tooling</h3>
+        <div class="chip-row">
+          <span class="chip">Git</span>
+          <span class="chip">GitHub</span>
+          <span class="chip">Postman</span>
+          <span class="chip">MySQL</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="section-head">
+      <span class="eyebrow">Selected Builds</span>
+      <h2>Projects</h2>
+      <p class="section-desc">One reads a heartbeat. The other runs a campus.</p>
+    </div>
+
+    <div class="bento-projects">
+      <article class="project-card project-large" data-cursor-hover>
+        <div class="project-index">01</div>
+        <div class="project-body">
+          <img src="Gemini_Generated_Image_p0e8ecp0e8ecp0e8.png" alt="">
+          <h3>NeuroGuardian</h3>
+          <p class="project-tag">Multi-Modal Emergency AI Sentinel</p>
+          <p class="project-desc">
+            Reads ECG waveforms, medical scans, and live vitals at the same time and flags
+            what a human would catch too late. Built and shipped inside a single hackathon
+            sprint &mdash; no pre-written boilerplate, no second chances.
+          </p>
+          <div class="chip-row">
+            <span class="chip chip-outline">ECG Signal Processing</span>
+            <span class="chip chip-outline">Medical Imaging</span>
+            <span class="chip chip-outline">Real-time Vitals</span>
+          </div>
+        </div>
+        <div class="project-glow"></div>
+      </article>
+
+      <article class="project-card project-small" data-cursor-hover>
+        <div class="project-index">02</div>
+        <div class="project-body">
+          <img src="OIP.webp" alt="">
+          <h3>Student Management System</h3>
+          <p class="project-tag">Full-Stack CRUD Engine</p>
+          <p class="project-desc">
+            Controller&ndash;Service&ndash;Repository done properly: Spring Boot underneath,
+            Hibernate handling the persistence, MySQL queries tuned instead of just working,
+            and a Fetch API frontend that never blocks the UI.
+          </p>
+          <div class="chip-row">
+            <span class="chip chip-outline">Spring Boot</span>
+            <span class="chip chip-outline">Hibernate</span>
+            <span class="chip chip-outline">MySQL</span>
+          </div>
+        </div>
+        <div class="project-glow"></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section class="section" id="timeline">
+    <div class="section-head">
+      <span class="eyebrow">Trajectory</span>
+      <h2>Certifications &amp; Experience</h2>
+      <p class="section-desc">Industry-validated, then stress-tested on 600+ problems.</p>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-track"></div>
+
+      <div class="timeline-item" data-cursor-hover>
+        <div class="timeline-node"></div>
+        <div class="timeline-card">
+          <span class="timeline-org">JPMorgan Chase &amp; Co.</span>
+          <h3>Software Engineering Job Simulation</h3>
+          <p>Worked through real backend tooling tasks against an enterprise-scale codebase.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-cursor-hover>
+        <div class="timeline-node"></div>
+        <div class="timeline-card">
+          <span class="timeline-org">Deloitte Australia</span>
+          <h3>Technology Job Simulation</h3>
+          <p>Analyzed cloud architecture decisions and stress-tested system optimizations.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-cursor-hover>
+        <div class="timeline-node"></div>
+        <div class="timeline-card">
+          <span class="timeline-org">Infosys SpringBoard</span>
+          <h3>Enterprise Java Programming Certification</h3>
+          <p>Locked in enterprise Java patterns most courses skip past.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-cursor-hover>
+        <div class="timeline-node"></div>
+        <div class="timeline-card">
+          <span class="timeline-org">Problem Solving Milestone</span>
+          <h3>600+ DSA Problems Cracked</h3>
+          <p>No shortcuts &mdash; just consistent reps across competitive programming platforms.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section section-tight" id="education">
+    <div class="education-row" data-cursor-hover>
+      <div>
+        <span class="eyebrow">Education</span>
+        <h3>B.Tech, Computer Science &amp; Engineering (AI &amp; ML)</h3>
+        <p class="edu-school">CMR College of Engineering and Technology</p>
+      </div>
+      <div class="edu-cgpa">
+        <span class="cgpa-number">8.45</span>
+        <span class="cgpa-label">CGPA / 10.00</span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer" id="contact">
+  <div class="footer-inner">
+    <h2 class="footer-title">Got something worth <span class="gradient-text">building?</span></h2>
+    <div class="footer-links">
+      <a href="https://github.com/" target="_blank" rel="noopener" class="magnetic-link" data-cursor-hover>
+        <span>GitHub</span>
+      </a>
+      <a href="https://linkedin.com/" target="_blank" rel="noopener" class="magnetic-link" data-cursor-hover>
+        <span>LinkedIn</span>
+      </a>
+      <a href="https://leetcode.com/" target="_blank" rel="noopener" class="magnetic-link" data-cursor-hover>
+        <span>LeetCode</span>
+      </a>
+      <a href="mailto:hello@example.com" class="magnetic-link" data-cursor-hover>
+        <span>Email</span>
+      </a>
+    </div>
+    <p class="footer-meta">Designed and built by Roshan &mdash; © <span id="year"></span></p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
